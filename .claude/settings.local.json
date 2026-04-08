@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm audit:*)",
+      "Bash(npx vitest:*)",
+      "mcp__playwright"
+    ]
+  }
+}

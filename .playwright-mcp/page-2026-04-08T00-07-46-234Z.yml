@@ -1,0 +1,91 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a pricing card component for a SaaS product
+            - img [ref=e60]
+          - generic [ref=e84]:
+            - img [ref=e87]
+            - generic [ref=e92]:
+              - generic [ref=e95]: Edit File
+              - separator [ref=e96]
+              - generic [ref=e99]: Edit File
+              - separator [ref=e100]
+              - generic [ref=e101]:
+                - paragraph [ref=e102]: "Done! Created a polished SaaS pricing card with:"
+                - list [ref=e103]:
+                  - listitem [ref=e104]: Gradient header with plan name and description
+                  - listitem [ref=e105]: Clear pricing display with billing note
+                  - listitem [ref=e106]: Call-to-action button with hover states
+                  - listitem [ref=e107]: Feature list with check icons
+                  - listitem [ref=e108]: Professional styling with shadows, rounded corners, and proper spacing
+                  - listitem [ref=e109]: Responsive design using Tailwind
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [ref=e31]
+          - tab "Code" [active] [selected] [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e110]:
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118] [cursor=pointer]:
+              - img [ref=e119]
+              - img [ref=e121]
+              - generic [ref=e123]: components
+            - generic [ref=e126] [cursor=pointer]:
+              - img [ref=e127]
+              - generic [ref=e132]: PricingCard.jsx
+          - generic [ref=e134] [cursor=pointer]:
+            - img [ref=e135]
+            - generic [ref=e140]: App.jsx
+        - separator [ref=e141]
+        - code [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e149]:
+              - generic [ref=e152]: "1"
+              - generic [ref=e156]: "2"
+              - generic [ref=e157]:
+                - generic [ref=e158] [cursor=pointer]: 
+                - generic [ref=e159]: "3"
+              - generic [ref=e160]:
+                - generic [ref=e161] [cursor=pointer]: 
+                - generic [ref=e162]: "4"
+              - generic [ref=e163]:
+                - generic [ref=e164] [cursor=pointer]: 
+                - generic [ref=e165]: "5"
+              - generic [ref=e172]: "6"
+              - generic [ref=e174]: "7"
+              - generic [ref=e176]: "8"
+              - generic [ref=e178]: "9"
+              - generic [ref=e180]: "10"
+            - generic [ref=e219]:
+              - generic [ref=e221]: import PricingCard from '@/
+              - generic [ref=e223]: components/PricingCard';
+              - generic [ref=e226]: "export default function App() {"
+              - generic [ref=e228]: return (
+              - generic [ref=e230]: <div
+              - generic [ref=e232]: className="min-h-screen
+              - generic [ref=e234]: bg-gradient-to-br
+              - generic [ref=e236]: from-slate-50 to-slate-100
+              - generic [ref=e238]: flex items-center
+              - generic [ref=e240]: justify-center p-8">
+              - generic [ref=e242]: <PricingCard />
+              - generic [ref=e244]: </div>
+              - generic [ref=e246]: );
+              - generic [ref=e248]: "}"
+            - textbox "Editor content" [ref=e251]
+  - alert [ref=e47]
+  - generic [ref=e252]:
+    - alert
+    - alert
